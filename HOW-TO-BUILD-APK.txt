@@ -1,0 +1,48 @@
+=========================================================
+   DESI HIGHWAY RIDER - ANDROID APK BUILD GUIDE
+   (Free & Automatic via GitHub Actions - No Coding Needed!)
+=========================================================
+
+IS ZIP MEIN KYA HAI:
+1. Poora Mobile-Ready Game (Landscape Fullscreen, Buttons + Tilt + Swipe + Combo, Auto-Gas, Auto-Low Graphics)
+2. capacitor.config.json (Android app config: com.desihighway.rider)
+3. android-config/patch-android.mjs (Landscape lock, immersive fullscreen, keepScreenOn, dark theme, icons)
+4. .github/workflows/build-apk.yml (Automatic APK Compiler!)
+5. dist/ (Ready built web files)
+
+---------------------------------------------------------
+TARIKA 1: SABSE AASAN — 3 MINUTE MEIN REAL .APK BANAO (FREE)
+---------------------------------------------------------
+Step 1: GitHub.com par free account banao aur aik naya Repository banao (e.g. desi-highway-rider).
+Step 2: Is ZIP ko extract karo aur ANDAR KI SAARI FILES (including `.github` folder!) ko GitHub repository mein upload / push karo.
+        TIP: Agar GitHub web upload se `.github` folder upload na ho, to repo mein "Add file -> Create new file" se path likho:
+        .github/workflows/build-apk.yml
+        aur is file ka code paste kar ke commit kar do.
+Step 3: GitHub repo mein upar "Actions" tab par click karo.
+Step 4: Left side par "Build Android APK" select karo -> "Run workflow" dabao!
+Step 5: 3-4 minute wait karo jab green checkmark ✅ aa jaye.
+Step 6: Run par click karo -> neeche "Artifacts" mein "Desi-Highway-Rider-APK" download karo!
+Step 7: Downloaded ZIP extract karo -> andar `app-debug.apk` milegi! Usay Android phone mein install karo aur khelo!
+
+---------------------------------------------------------
+TARIKA 2: ANDROID STUDIO SE APNE PC PAR .APK BANAO
+---------------------------------------------------------
+1. Terminal kholo is folder mein aur chalao:
+   npm install --legacy-peer-deps
+   npm run build
+   npm install --no-save @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+   npx cap add android
+   node android-config/patch-android.mjs
+   npx cap sync android
+   npx cap open android
+2. Android Studio mein: Build -> Build Bundle(s) / APK(s) -> Build APK(s)
+3. APK location:
+   android/app/build/outputs/apk/debug/app-debug.apk
+
+---------------------------------------------------------
+TARIKA 3: DIRECT MOBILE INSTALL (BINA APK KE ABHI KHELO!)
+---------------------------------------------------------
+Apne phone ke Chrome browser mein live game link kholo -> Menu (3 dots) -> "Install app" / "Add to Home screen".
+Game bilkul fullscreen landscape mobile app ki tarah chalega (Auto-Low graphics, Tilt/Swipe/Buttons sab active!).
+
+Enjoy Desi Highway Rider!

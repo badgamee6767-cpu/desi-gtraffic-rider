@@ -1,0 +1,17 @@
+DESI HIGHWAY RIDER — ANDROID APK
+
+This project includes the complete game source, a prebuilt web bundle, Capacitor Android configuration, and a GitHub Actions workflow that compiles an installable debug APK.
+
+WHY THERE IS NO APK IN THIS ZIP:
+An Android APK must be compiled with Android SDK/Gradle. This build environment does not have Android SDK installed, and package downloads timed out, so no valid APK could be produced here.
+
+AUTOMATIC BUILD (NO ANDROID STUDIO NEEDED):
+1. Create a new GitHub repository.
+2. Extract this ZIP on your PC.
+3. Upload the CONTENTS of the extracted folder to the repository (including the hidden .github folder).
+4. Open the repository's Actions tab.
+5. Select “Build Android APK” and press “Run workflow”.
+6. When the run finishes successfully, open it and download the “Desi-Highway-Rider-APK” artifact.
+7. Extract that downloaded artifact ZIP. Install app-debug.apk on your Android phone.
+
+The workflow is already included at .github/workflows/build-apk.yml.

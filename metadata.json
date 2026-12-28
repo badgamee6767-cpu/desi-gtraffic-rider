@@ -1,0 +1,6 @@
+{
+  "name": "Desi Highway Rider",
+  "description": "3D Traffic Rider style motorcycle racing game featuring Pakistani bikes like CD 70, CG 125, Yamaha YBR 125G, Suzuki GS 150, cycles, massive custom modifications, and multiple highway modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
